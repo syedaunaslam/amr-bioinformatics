@@ -109,12 +109,13 @@ python3 tem_variants.py
 
 ## 4. What does *E. coli* switch on when it survives a sub-lethal dose?
 
-**Tools:** R, **Bioconductor** (`limma`), `readxl`
+**Tools:** R, **Bioconductor** (`limma`, `DESeq2`), `readxl`
 **Data:** GEO series **GSE327881**, downloaded live from NCBI — *E. coli* MG1655
 exposed to a sub-lethal dose of the engineered endolysin LNT113; RNA-seq,
 three groups of three replicates
-**Files:** `prepare_counts.R`, `bioc_rnaseq.R`, `rnaseq_mds.png`,
-`deg_T_vs_NC.csv`, `deg_L_vs_NC.csv`, `bioc_results.txt`
+**Files:** `prepare_counts.R`, `bioc_rnaseq.R`, `deseq2_rnaseq.R`,
+`rnaseq_mds.png`, `deg_T_vs_NC.csv`, `deg_L_vs_NC.csv`, `bioc_results.txt`,
+`deseq2_T_vs_NC.csv`, `deseq2_L_vs_NC.csv`, `deseq2_results.txt`
 
 Sub-lethal exposure is the condition that matters most for resistance: a dose
 that fails to kill gives the bacterium both the pressure and the opportunity to
@@ -137,4 +138,26 @@ An endolysin attacks the cell wall, so a cell struggling to hold its potassium
 is exactly what one would expect, and the data say so without being asked.
 Alongside it `nrdH` and `nrdI` rise, and envelope-related genes including `cpxA`
 and the murein endopeptidase `mepA` fall.
+
+### The same question asked a second way
+
+A single method can produce a result that belongs to the method. So the whole
+contrast was repeated with **DESeq2**, which models counts with a negative
+binomial distribution rather than transforming them first, and the two were
+compared gene by gene.
+
+| | limma | DESeq2 | shared |
+|---|---|---|---|
+| Treated vs control | 1,697 | 1,982 | 1,654 (97.5%) |
+| Second condition vs control | 1,326 | 1,542 | 1,230 (92.8%) |
+
+The log2 fold-changes correlate at **r = 0.967** and **r = 0.969**, and `kdpA`
+is the top gene under both methods (padj 2.9 × 10⁻⁹⁹ and 8.0 × 10⁻¹¹⁴ in
+DESeq2). Two methods built on different assumptions picking out the same genes
+is the reason to run the comparison twice.
+
+One caveat worth stating plainly: GEO supplies this series as a file named
+"Normalized_counts". Its values are integers, so DESeq2 will accept them, but
+DESeq2 is designed for raw counts and performs its own normalisation. The
+agreement above should be read with that in mind.
 
