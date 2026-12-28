@@ -1,0 +1,45 @@
+Counts matrix: 4639 genes x 9 samples
+Groups: NC, T, L 
+
+Genes kept after filtering (>=10 counts in >=3 samples): 4194 
+
+T_vs_NC 
+  tested: 4177  up: 996  down: 986 
+  strongest genes:
+    kdpA       log2FC   11.41   padj 2.87e-99
+    ybeM       log2FC    3.42   padj 1.76e-92
+    yidB       log2FC    2.53   padj 3.69e-46
+    ydcL       log2FC    2.35   padj 1.47e-40
+    cpxA       log2FC   -2.58   padj 2.38e-38
+    hspQ       log2FC    2.86   padj 2.86e-36
+    nrdH       log2FC    4.30   padj 1.19e-35
+    atpH       log2FC   -3.04   padj 7.32e-34
+
+L_vs_NC 
+  tested: 4177  up: 796  down: 746 
+  strongest genes:
+    kdpA       log2FC   12.20   padj 7.98e-114
+    ybeM       log2FC    2.93   padj 3.76e-67
+    ydcL       log2FC    2.70   padj 4.37e-54
+    nrdH       log2FC    4.88   padj 4.49e-46
+    nrdI       log2FC    5.01   padj 1.05e-44
+    yidB       log2FC    2.37   padj 1.39e-40
+    yibH       log2FC    4.75   padj 7.24e-32
+    phoB       log2FC    5.85   padj 2.61e-27
+
+Agreement with limma, T vs NC 
+  genes in both analyses: 4177 
+  correlation of log2 fold-changes: 0.967
+  significant in DESeq2: 1982  in limma: 1697  in both: 1654 
+  overlap: 97.5% of the smaller set
+
+Agreement with limma, L vs NC 
+  genes in both analyses: 4177 
+  correlation of log2 fold-changes: 0.969
+  significant in DESeq2: 1542  in limma: 1326  in both: 1230 
+  overlap: 92.8% of the smaller set
+
+Reading of the result
+  Where two methods built on different assumptions pick out the same
+  genes, the finding belongs to the bacteria and not to the software.
+  That is the only reason to run the comparison twice.
