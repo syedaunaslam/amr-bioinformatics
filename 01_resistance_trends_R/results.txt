@@ -1,0 +1,27 @@
+E. coli isolates after first-isolate filtering: 271 
+
+Resistance by period (%):
+    period           drug resistance tested
+ 2006-2009    Amoxicillin  45.714286     70
+ 2010-2013    Amoxicillin  62.264151     53
+ 2014-2017    Amoxicillin  51.898734     79
+ 2002-2005  Ciprofloxacin   3.846154     52
+ 2006-2009  Ciprofloxacin  10.810811     74
+ 2010-2013  Ciprofloxacin  16.666667     60
+ 2014-2017  Ciprofloxacin  20.253165     79
+ 2002-2005     Gentamicin   0.000000     54
+ 2006-2009     Gentamicin   4.000000     75
+ 2010-2013     Gentamicin   1.666667     60
+ 2014-2017     Gentamicin   5.063291     79
+ 2002-2005 Co-trimoxazole  28.571429     56
+ 2006-2009 Co-trimoxazole  34.666667     75
+ 2010-2013 Co-trimoxazole  40.000000     60
+ 2014-2017 Co-trimoxazole  36.708861     79
+
+First period vs last period (chi-squared test):
+  Amoxicillin      not enough isolates tested in both periods
+  Ciprofloxacin     3.8% -> 20.3%   p = 0.0160  *
+  Gentamicin        0.0% ->  5.1%   p = 0.2452
+  Co-trimoxazole   28.6% -> 36.7%   p = 0.4220
+
+Saved plot: ecoli_resistance_trend.png
