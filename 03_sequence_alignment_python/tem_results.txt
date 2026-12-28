@@ -1,0 +1,26 @@
+AAB59737.1      286 aa   TEM-1  (cloning vector pBR322, from E. coli)
+AAP20891.1      286 aa   TEM-1  (Acinetobacter baumannii)
+CAA38429.1      286 aa   TEM-2  (Pseudomonas aeruginosa)
+
+Pairwise comparison
+------------------------------------------------------------------------
+AAB59737.1 vs AAP20891.1   identity 100.0%   0 substitution(s)
+AAB59737.1 vs CAA38429.1   identity  99.7%   1 substitution(s)
+    Q37K
+AAP20891.1 vs CAA38429.1   identity  99.7%   1 substitution(s)
+    Q37K
+------------------------------------------------------------------------
+
+Reading of the result
+  The two TEM-1 sequences come from Escherichia coli and from Acinetobacter
+  baumannii, which are not close relatives. An enzyme that is identical, or
+  almost identical, in both is far more easily explained by the gene moving
+  between the species on a plasmid than by each species arriving at the same
+  protein independently. This is the mechanism that makes resistance a shared
+  problem rather than a local one.
+
+  TEM-2 differs from TEM-1 at a small number of positions. Single substitutions
+  of this kind are what separate the ordinary TEM enzymes from the
+  extended-spectrum variants that defeat the later cephalosporins, which is why
+  the exact position of a change matters as much as the number of changes.
+
