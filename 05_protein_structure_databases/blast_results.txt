@@ -1,0 +1,48 @@
+Query: P62593  (286 aa)
+Submitting blastp against Swiss-Prot. This runs on NCBI's servers and
+usually takes one to three minutes.
+
+/usr/local/lib/python3.13/site-packages/Bio/Blast/NCBIWWW.py:275: BiopythonWarning: BLAST request K3NRCY8W016 is taking longer than 10 minutes, consider re-issuing it
+  warnings.warn(
+Returned in 1561 s. 25 hits.
+
+Accession      Identity   Cover     E-value  Description
+----------------------------------------------------------------------------------------------------
+P62593.1         100.0%    100%     0.0e+00  RecName: Full=Beta-lactamase TEM; AltName: Full=IRT-4; Alt
+Q48406.1          99.7%    100%     0.0e+00  RecName: Full=Beta-lactamase TEM-12; Flags: Precursor [Kle
+P0AD63.1          65.5%     99%    5.3e-137  RecName: Full=Beta-lactamase SHV-1; AltName: Full=PIT-2; F
+Q9S424.1          65.1%     99%    1.0e-136  RecName: Full=Beta-lactamase SHV-13; Flags: Precursor [Kle
+P0A9Z8.1          65.1%     99%    1.1e-136  RecName: Full=Beta-lactamase SHV-2; AltName: Full=SHV-2A; 
+O08337.1          65.1%     99%    2.6e-136  RecName: Full=Beta-lactamase SHV-8; Flags: Precursor [Esch
+P0A9Z7.1          65.1%     99%    4.6e-136  RecName: Full=Beta-lactamase SHV-2; AltName: Full=SHV-2A; 
+Q9S169.1          65.1%     99%    8.8e-136  RecName: Full=Beta-lactamase SHV-24; Flags: Precursor [Esc
+Q9AHN9.1          64.8%     99%    9.1e-136  RecName: Full=Beta-lactamase SHV-29; Flags: Precursor [Kle
+P30896.1          65.1%     99%    1.0e-135  RecName: Full=Beta-lactamase SHV-3; Flags: Precursor [Kleb
+P0A3M1.1          64.8%     99%    1.7e-135  RecName: Full=Beta-lactamase SHV-5; Flags: Precursor [Kleb
+Q93LM8.1          64.8%     99%    6.2e-135  RecName: Full=Beta-lactamase SHV-34; Flags: Precursor [Esc
+Q848S4.1          64.4%     99%    8.7e-135  RecName: Full=Beta-lactamase SHV-46; Flags: Precursor [Kle
+P05192.1          63.9%     97%    6.5e-131  RecName: Full=Beta-lactamase; AltName: Full=Penicillinase;
+P37323.1          67.9%     92%    1.9e-130  RecName: Full=Beta-lactamase SHV-4; AltName: Full=Ceftazid
+P18251.1          62.0%     99%    1.4e-125  RecName: Full=Beta-lactamase Ohio-1; Flags: Precursor [Ent
+P96348.1          66.5%     91%    7.1e-125  RecName: Full=Beta-lactamase SHV-6; Flags: Precursor [Kleb
+P30897.1          47.9%     98%     1.0e-88  RecName: Full=Beta-lactamase; AltName: Full=Carbenicillina
+Q44056.2          45.9%     96%     7.9e-76  RecName: Full=Beta-lactamase AER-1; AltName: Full=Penicill
+P37322.1          43.1%     95%     1.7e-68  RecName: Full=Beta-lactamase CARB-3; AltName: Full=Carbeni
+P16897.1          42.7%     95%     1.8e-68  RecName: Full=Beta-lactamase PSE-4; AltName: Full=Beta-lac
+P81781.1          42.3%     97%     3.0e-68  RecName: Full=Beta-lactamase CARB-6; AltName: Full=Carbeni
+Q03170.1          42.7%     95%     4.6e-68  RecName: Full=Beta-lactamase PSE-1; AltName: Full=Beta-lac
+Q9EZQ7.1          46.1%     85%     5.8e-67  RecName: Full=Beta-lactamase AST-1; Flags: Precursor [Noca
+P14171.1          42.8%     92%     1.0e-63  RecName: Full=Beta-lactamase; AltName: Full=Penicillinase;
+----------------------------------------------------------------------------------------------------
+
+2 hits above 95% identity, 23 between 40 and 95%, 0 below 40%.
+
+Reading of the result
+  The hits at very high identity are the TEM family itself: the same enzyme
+  carried by different bacteria. Below them sit the other class A
+  beta-lactamases, similar enough to share the fold and the catalytic serine
+  but different enough to have their own substrate preferences. A search like
+  this is how a newly sequenced resistance gene is placed in that picture, and
+  how a prediction is made about which antibiotics it will defeat before any
+  of them is tested.
+
