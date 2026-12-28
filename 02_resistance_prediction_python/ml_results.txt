@@ -1,0 +1,35 @@
+Isolates tested for ciprofloxacin : 976
+Resistant                         : 167 (17.1%)
+Features after encoding           : 76
+
+Baseline (always susceptible) accuracy : 0.829
+Random forest accuracy                 : 0.792
+Random forest ROC AUC                  : 0.885
+
+Confusion matrix (rows = truth, cols = predicted):
+           pred S/I  pred R
+truly S/I       192      51
+truly R          10      40
+
+              precision    recall  f1-score   support
+
+         S/I      0.950     0.790     0.863       243
+           R      0.440     0.800     0.567        50
+
+    accuracy                          0.792       293
+   macro avg      0.695     0.795     0.715       293
+weighted avg      0.863     0.792     0.812       293
+
+Ten most informative features:
+  TMP_R                        0.1240
+  SXT_S                        0.1002
+  AMC_S                        0.0827
+  AMC_R                        0.0795
+  age                          0.0520
+  AMX_R                        0.0459
+  SXT_R                        0.0425
+  TMP_S                        0.0392
+  TOB_R                        0.0367
+  TOB_S                        0.0343
+
+Saved plot: cip_prediction.png
