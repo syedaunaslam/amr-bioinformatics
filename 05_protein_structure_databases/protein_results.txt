@@ -1,0 +1,41 @@
+======================================================================
+UniProt / Swiss-Prot entry P62593
+======================================================================
+Protein     : Beta-lactamase TEM
+Gene        : bla
+Organism    : Escherichia coli
+Reviewed    : UniProtKB reviewed (Swiss-Prot) <- Swiss-Prot entries are manually curated
+Length      : 286 aa
+EC number   : 3.5.2.6
+
+Annotated features of interest
+  Signal         1-23       
+  Chain          24-286     Beta-lactamase TEM
+  Active site    68         Nucleophile; acyl-ester intermediate
+  Active site    71         Proton acceptor
+  Active site    128        Proton donor
+  Active site    164        Proton acceptor
+  Binding site   232-234    
+
+Keywords    : 3D-structure, Antibiotic resistance, Direct protein sequencing, Disulfide bond, Hydrolase, Plasmid, Signal, Transposable element
+
+======================================================================
+Protein Data Bank entry 1BTL
+======================================================================
+Title       : CRYSTAL STRUCTURE OF ESCHERICHIA COLI TEM1 BETA-LACTAMASE AT 1.8 ANGSTROMS RESOLUTION
+Method      : X-RAY DIFFRACTION
+Resolution  : 1.8 A
+Deposited   : 1993-11-01
+
+Chain A: 263 residues resolved in the crystal
+  residue 70   SER
+  residue 73   LYS
+  residue 130  SER
+  residue 166  GLU
+  residue 234  LYS
+
+Size of the folded protein (CA atoms):
+  bounding box : [39.6 35.4 52.8] A
+  radius of gyration : 17.700000762939453 A
+
+Saved TEM1_P62593.fasta (286 aa) for the BLAST search
