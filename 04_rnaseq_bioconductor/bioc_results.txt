@@ -1,0 +1,36 @@
+Genes: 4639  Samples: 9 
+Groups: NC x 3, T x 3, L x 3 
+
+Genes kept after filtering: 4194 
+
+T_vs_NC:  741 genes up, 967 genes down  (adj.P < 0.05, |log2FC| > 1)
+Top 10 by p-value:
+       logFC AveExpr P.Value adj.P.Val
+kdpA 10.4199  8.5455       0         0
+ynaE -3.4493  2.3496       0         0
+ybeM  3.3796  7.4567       0         0
+ybhG -3.0047  5.9343       0         0
+lolD -3.6388  4.4838       0         0
+ptsN -2.9799  6.0901       0         0
+mepA -2.9802  3.8594       0         0
+xseA -3.1095  5.9304       0         0
+cpxA -2.5602  6.6594       0         0
+nrdH  3.9123  4.8522       0         0
+
+L_vs_NC:  755 genes up, 578 genes down  (adj.P < 0.05, |log2FC| > 1)
+Top 10 by p-value:
+       logFC AveExpr P.Value adj.P.Val
+kdpA 11.4966  8.5455       0     0e+00
+nrdI  4.5722  4.1510       0     0e+00
+nrdH  4.6505  4.8522       0     0e+00
+ynaE -3.0104  2.3496       0     0e+00
+ybeM  3.0720  7.4567       0     0e+00
+appY  3.9352  5.1747       0     0e+00
+ynaM -2.2225  1.2714       0     1e-04
+ydfK -3.5218  2.0631       0     1e-04
+ydcL  2.8681  8.3308       0     1e-04
+yidB  2.5159  6.6778       0     1e-04
+null device 
+          1 
+
+Saved plots: rnaseq_mds.png
