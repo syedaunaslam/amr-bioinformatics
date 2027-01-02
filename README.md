@@ -41,7 +41,7 @@ script beside it, and every caveat is stated rather than buried.
 | **1** | Is resistance actually rising? | [`01_resistance_trends_R`](01_resistance_trends_R) | R, `AMR`, `ggplot2` | Ciprofloxacin in *E. coli* **3.8% → 20.3%**, χ² *p* = 0.016 |
 | **2** | Can routine lab data predict it? | [`02_resistance_prediction_python`](02_resistance_prediction_python) | Python, pandas, scikit-learn | Random forest, **ROC AUC 0.885**, recall 0.80 |
 | **3** | How does it move between species? | [`03_sequence_alignment_python`](03_sequence_alignment_python) | Python, Biopython, NCBI | TEM-1 **100% identical** in *E. coli* and *A. baumannii* |
-| **4** | What does the cell do under stress? | [`04_rnaseq_bioconductor`](04_rnaseq_bioconductor) | R/Bioconductor, `limma`, `DESeq2` | `kdpA` up ~1000× — but **the buffer-only control does the same** ([correction](#correction-october-2026-what-the-control-showed)) |
+| **4** | What does the cell do under stress? | [`04_rnaseq_bioconductor`](04_rnaseq_bioconductor) | R/Bioconductor, `limma`, `DESeq2` | `kdpA` up ~1000× — but **the buffer-only control does the same** ([correction](#correction-january-2027-what-the-control-showed)) |
 | **5** | What is the enzyme that causes it? | [`05_protein_structure_databases`](05_protein_structure_databases) | UniProt/Swiss-Prot, RCSB PDB, NCBI BLAST | Catalytic centre confirmed at **1.8 Å**; family falls into three tiers |
 
 ---
@@ -104,7 +104,7 @@ to the bacteria and not to the software.
 Two models agreeing is not the same as a result being real: both were fitted to the same
 comparison, and that comparison was missing its control.
 
-### Correction (October 2026): what the control showed
+### Correction (January 2027): what the control showed
 
 The series carries a **buffer-only control** — the same strain, the same handling, the same
 reference, no endolysin. I had not used it. Running the contrast against it changes the reading:
